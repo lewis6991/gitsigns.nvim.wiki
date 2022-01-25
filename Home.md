@@ -1,4 +1,4 @@
 Welcome to the gitsigns.nvim wiki!
 
 
-* [FAQ](#FAQ)  
+* [FAQ](https://github.com/lewis6991/gitsigns.nvim/wiki/FAQ)  
