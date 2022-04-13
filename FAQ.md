@@ -2,6 +2,8 @@
 
 `<C-w>w`
 
+---
+
 ### How do I change the color of X?
 
 For every style-able element in Gitsigns, there is an associated highlight group that can be configured/customized. Most well-developed colorschemes will style this for you, however if you want to manually override the default you can do something like:
@@ -39,3 +41,5 @@ To see all Gitsigns highlights, see `:help gitsigns`.
 To see all currently defined highlight groups run `:highlight`.
 
 To learn more about highlight groups see `:help :highlight`.
+
+---
